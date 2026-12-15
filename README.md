@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/hero.svg" alt="hero" width="100%" />
+  <img src="assets/hero-black.svg" alt="hero" width="100%" />
 </div>
 
 
