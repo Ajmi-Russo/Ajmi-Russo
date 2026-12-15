@@ -4,16 +4,9 @@
   <img src="assets/ajmirusso.svg" alt="AJMI RUSSO" width="100%" />
 </div>
 
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-E32636?style=for-the-badge&labelColor=0D0D0D" alt="Always building" />
-<img src="https://img.shields.io/badge/LOCATION-TUNISIA-8B8B8B?style=for-the-badge&labelColor=0D0D0D" alt="Tunisia" />
-<img src="https://img.shields.io/badge/MODE-ON%20A%20MISSION-E32636?style=for-the-badge&labelColor=0D0D0D" alt="On a mission" />
-
-<br/><br/>
-
 <div align="center">
-
+  <img src="assets/hero.svg" alt="hero" width="100%" />
+</div>
 
 
 </div>
@@ -25,6 +18,14 @@
 *I don't just write code. I build things that work.*
 
 <br/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-E32636?style=for-the-badge&labelColor=0D0D0D" alt="Always building" />
+<img src="https://img.shields.io/badge/LOCATION-TUNISIA-8B8B8B?style=for-the-badge&labelColor=0D0D0D" alt="Tunisia" />
+<img src="https://img.shields.io/badge/MODE-ON%20A%20MISSION-E32636?style=for-the-badge&labelColor=0D0D0D" alt="On a mission" />
+
+<br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GITHUB-AJMI--RUSSO-E32636?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajmi-Russo)
 [![Discord](https://img.shields.io/badge/DISCORD-CONNECT-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/768941626990526484)
