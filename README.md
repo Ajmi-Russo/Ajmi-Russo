@@ -1,368 +1,350 @@
+ <div align="center">
+
+<div align="center">
+  <img src="ajmirusso.svg" alt="AJMI RUSSO" width="100%" />
+</div>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-E32636?style=for-the-badge&labelColor=0D0D0D" alt="Always building" />
+<img src="https://img.shields.io/badge/LOCATION-TUNISIA-8B8B8B?style=for-the-badge&labelColor=0D0D0D" alt="Tunisia" />
+<img src="https://img.shields.io/badge/MODE-ON%20A%20MISSION-E32636?style=for-the-badge&labelColor=0D0D0D" alt="On a mission" />
+
+<br/><br/>
+
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<!-- HERO -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=AJMI%20MED%20AZIZ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Business%20Intelligence%20%7C%20Developer%20%7C%20Builder&descAlignY=60&descSize=17&animation=fadeIn&color=0:050a14,45:071b3d,100:0057ff](https://capsule-render.vercel.app/api?type=waving\&height=220\&section=header\&text=AJMI%20MED%20AZIZ\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Business%20Intelligence%20%7C%20Developer%20%7C%20Builder\&descAlignY=60\&descSize=17\&animation=fadeIn\&color=0:050a14,45:071b3d,100:0057ff)" />
-
-<br>
-
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=00B4FF&center=true&vCenter=true&width=700&lines=%3E+booting+ajmi.sys...;%3E+initializing+developer+environment...;%3E+turning+data+into+decisions;%3E+building+APIs+%26+automation;%3E+shipping+Discord+bots;%3E+system+online+%E2%9C%93](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2800\&pause=900\&color=00B4FF\&center=true\&vCenter=true\&width=700\&lines=%3E+booting+ajmi.sys...;%3E+initializing+developer+environment...;%3E+turning+data+into+decisions;%3E+building+APIs+%26+automation;%3E+shipping+Discord+bots;%3E+system+online+%E2%9C%93)" alt="Typing animation" />
-
-<br><br>
-
-<img src="[https://img.shields.io/badge/STATUS-ONLINE-00B4FF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/STATUS-ONLINE-00B4FF?style=for-the-badge\&labelColor=050A14)" />
-<img src="[https://img.shields.io/badge/ROLE-BI%20STUDENT-2F6BFF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/ROLE-BI%20STUDENT-2F6BFF?style=for-the-badge\&labelColor=050A14)" />
-<img src="[https://img.shields.io/badge/FOCUS-BACKEND%20%26%20APIs-00B4FF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/FOCUS-BACKEND%20%26%20APIs-00B4FF?style=for-the-badge\&labelColor=050A14)" />
-<img src="[https://img.shields.io/badge/BUILDING-RUSSO%20%7C%20SARBINI-2F6BFF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/BUILDING-RUSSO%20%7C%20SARBINI-2F6BFF?style=for-the-badge\&labelColor=050A14)" />
-
-<br><br>
-
-<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=00B4FF](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=00B4FF)" width="85%" />
 
 </div>
 
-<br>
+**I build Power BI models that turn noisy data into clear next steps**
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+*From raw SQL to executive decisions: building Power BI solutions that drive action, not just views.*
 
-<!-- ABOUT -->
+*I don't just write code. I build things that work.*
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br/>
 
-## `> whoami`
+[![GitHub](https://img.shields.io/badge/GITHUB-AJMI--RUSSO-E32636?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajmi-Russo)
+[![Discord](https://img.shields.io/badge/DISCORD-CONNECT-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/768941626990526484)
 
-<div align="center">
+</div>
+
+---
+
+## `01` / ABOUT
 
 ```text
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   AJMI MED AZIZ                                                   ║
-║   ────────────────────────────────────────────────────────────   ║
-║                                                                  ║
-║   Business Intelligence student & developer.                     ║
-║                                                                  ║
-║   I build APIs, automation systems, Discord bots,                ║
-║   dashboards and full-stack applications.                        ║
-║                                                                  ║
-║   Currently exploring backend architecture, databases,            ║
-║   AI-powered systems and turning ideas into working products.     ║
-║                                                                  ║
-║   > status: ONLINE                                               ║
-║   > location: TUNISIA                                            ║
-║   > coffee: REQUIRED                                             ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- TERMINAL -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1200&color=5F86B8&center=true&vCenter=true&width=650&lines=ajmi%40terminal%3A\~%24+neofetch;ajmi%40terminal%3A\~%24+./start-project.sh;ajmi%40terminal%3A\~%24+git+commit+-m+%22ship+it%22;ajmi%40terminal%3A\~%24+systemctl+status+developer;developer.service+-+active+(running)](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=14\&duration=3500\&pause=1200\&color=5F86B8\&center=true\&vCenter=true\&width=650\&lines=ajmi%40terminal%3A~%24+neofetch;ajmi%40terminal%3A~%24+./start-project.sh;ajmi%40terminal%3A~%24+git+commit+-m+%22ship+it%22;ajmi%40terminal%3A~%24+systemctl+status+developer;developer.service+-+active+\(running\))" alt="Terminal animation" />
-
-</div>
-
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- ACTIVITY -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> activity.log`
-
-```text
-┌─ 2026 ───────────────────────────────────────────────────────────┐
+┌────────────────────────────── AJMI ──────────────────────────────┐
 │                                                                  │
-│  [01] RUSSO API                                                  │
-│       └─ API licensing & management platform                     │
+│  > WHOAMI                                                        │
 │                                                                  │
-│  [02] SARBINI                                                     │
-│       └─ Restaurant discovery, QR ordering & management           │
+│  Business Intelligence student & developer.                      │
 │                                                                  │
-│  [03] DISCORD SYSTEMS                                             │
-│       └─ Bots, automation, games & utility systems               │
+│  > WHAT_I_DO                                                     │
 │                                                                  │
-│  [04] BUSINESS INTELLIGENCE                                      │
-│       └─ Data, dashboards, databases & analytics                  │
+│  ├── Business Intelligence & data-driven solutions               │
+│  ├── Full-stack application development                          │
+│  ├── Backend engineering & API architecture                      │
+│  ├── Discord bots & automation systems                           │
+│  ├── Database design & management                                │
+│  └── Exploring AI-powered applications                           │
+│                                                                  │
+│  > PHILOSOPHY                                                    │
+│                                                                  │
+│  Build with purpose. Think in systems.                           │
+│  Keep learning. Never stop experimenting.                        │
+│                                                                  │
+│  > CURRENT_STATE                                                 │
+│                                                                  │
+│  [ LEARNING ] [ BUILDING ] [ IMPROVING ]                         │
 │                                                                  │
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-<br>
+I'm interested in the intersection of software engineering, data, automation, and product development.
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+From backend architecture and database structures to interactive interfaces and intelligent systems, I enjoy understanding how everything connects.
 
-<!-- PROJECTS -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> projects`
-
-### `01 // RUSSO`
-
-<div align="center">
-
-<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=RUSSO%20API&fontSize=30&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=RUSSO%20API\&fontSize=30\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
-
-<br>
-
-**API Licensing Platform**
-
-A commercial API platform designed for license management, API keys, customers, configurations and usage statistics.
-
-<br>
-
-<img src="[https://skillicons.dev/icons?i=nodejs,js,postgres,supabase,vercel&theme=dark](https://skillicons.dev/icons?i=nodejs,js,postgres,supabase,vercel\&theme=dark)" />
-
-<br><br>
-
-<a href="[https://github.com/Ajmi-Russo/russo](https://github.com/Ajmi-Russo/russo)">
-<img src="[https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14](https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=050A14)" />
-</a>
-
-</div>
+My goal is simple: **build meaningful technology, not just more code.**
 
 ---
 
-### `02 // SARBINI`
+## `02` / ACTIVITY.LOG
 
-<div align="center">
+<details open>
+<summary><b>▸ CURRENT DEVELOPMENT TIMELINE</b></summary>
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=SARBINI&fontSize=30&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=SARBINI\&fontSize=30\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
+```text
+┌─ /var/log/ajmi/development.log ──────────────────────────────┐
+│                                                             │
+│  ● NOW                                                      │
+│  │                                                          │
+│  ├── RUSSO                                                  │
+│  │   └── API licensing & management infrastructure          │
+│  │       ├── License generation                             │
+│  │       ├── API authentication                             │
+│  │       └── Management & analytics                         │
+│  │                                                          │
+│  ├── SARBINI                                                │
+│  │   └── Restaurant discovery & management ecosystem        │
+│  │       ├── QR menus & reservations                        │
+│  │       ├── Orders & notifications                         │
+│  │       └── Restaurant management                          │
+│  │                                                          │
+│  ├── DISCORD SYSTEMS                                         │
+│  │   └── Bots, integrations & automation                    │
+│  │                                                          │
+│  └── BUSINESS INTELLIGENCE                                  │
+│      └── Data analysis, reporting & academic projects       │
+│                                                             │
+│  ● NEXT                                                     │
+│  │                                                          │
+│  └── More ideas. Better architecture. Bigger systems.       │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
 
-<br>
-
-**Restaurant Discovery & Management Platform**
-
-Restaurant discovery, reservations, QR menus, table ordering, restaurant management, notifications and analytics.
-
-<br>
-
-<img src="[https://skillicons.dev/icons?i=nodejs,js,mysql,html,css,electron,nginx&theme=dark](https://skillicons.dev/icons?i=nodejs,js,mysql,html,css,electron,nginx\&theme=dark)" />
-
-<br><br>
-
-<a href="[https://github.com/Ajmi-Russo/sarbini](https://github.com/Ajmi-Russo/sarbini)">
-<img src="[https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14](https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=050A14)" />
-</a>
-
-</div>
+</details>
 
 ---
 
-### `03 // DISCORD SYSTEMS`
+## `03` / PROJECTS
+
+*Selected systems. Different problems. One mindset.*
+
+### <img src="https://img.shields.io/badge/01-RUSSO-E32636?style=flat-square&labelColor=0D0D0D" alt="Russo" />
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=DISCORD%20SYSTEMS&fontSize=28&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=DISCORD%20SYSTEMS\&fontSize=28\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
+<img src="https://img.shields.io/badge/API-LICENSING-E32636?style=for-the-badge&labelColor=0D0D0D" alt="API Licensing" />
 
-<br>
+### RUSSO — API LICENSING PLATFORM
 
-**Bots • Automation • Games • APIs**
-
-Discord applications built with discord.js, Node.js and custom APIs.
-
-<br>
-
-<img src="[https://skillicons.dev/icons?i=nodejs,js,ts,mysql,postgres&theme=dark](https://skillicons.dev/icons?i=nodejs,js,ts,mysql,postgres\&theme=dark)" />
+**Infrastructure for commercial API licensing and management.**
 
 </div>
 
-<br>
+Russo is a licensing platform designed to help developers and businesses manage API access, customers, licenses, and application configurations through a centralized system.
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+**Core features**
 
-<!-- TECH STACK -->
+- API license generation and management.
+- API key authentication and access control.
+- Customer and license management.
+- Usage statistics and monitoring.
+- Centralized configuration management.
+- Administrative dashboard.
+- Discord bot and API integration.
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+**Technology**
 
-## `> modules.loaded`
+![Node.js](https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=node.js&logoColor=83CD29)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0D0D0D?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Vercel](https://img.shields.io/badge/Vercel-0D0D0D?style=flat-square&logo=vercel&logoColor=FFFFFF)
+
+[↗ GitHub Repository](https://github.com/Ajmi-Russo/RUSSO) · `Repository link can be updated`
+
+---
+
+### <img src="https://img.shields.io/badge/02-SARBINI-E32636?style=flat-square&labelColor=0D0D0D" alt="Sarbini" />
 
 <div align="center">
 
-### `LANGUAGES`
+<img src="https://img.shields.io/badge/RESTAURANT-ECOSYSTEM-E32636?style=for-the-badge&labelColor=0D0D0D" alt="Restaurant Ecosystem" />
 
-<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,python,html,css\&theme=dark)" />
+### SARBINI — RESTAURANT PLATFORM
 
-<br><br>
+**Connecting restaurant discovery with digital restaurant operations.**
 
-### `BACKEND`
+</div>
 
-<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
+Sarbini is a restaurant discovery and management ecosystem combining customer-facing experiences with restaurant administration tools.
 
-<br><br>
+**Core features**
 
-### `DATABASES & DATA`
+- Restaurant discovery.
+- Digital QR-code menus.
+- QR table identification.
+- Online reservations.
+- Online and manual orders.
+- Restaurant management dashboard.
+- Real-time notifications and chat.
+- Revenue statistics and analytics.
+- Menu and product management.
+- Desktop management through Electron.
 
-<img src="[https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,supabase\&theme=dark)" />
+**Technology**
 
-<br><br>
+![Node.js](https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=node.js&logoColor=83CD29)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=4479A1)
+![HTML5](https://img.shields.io/badge/HTML5-0D0D0D?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D0D0D?style=flat-square&logo=css3&logoColor=1572B6)
+![Electron](https://img.shields.io/badge/Electron-0D0D0D?style=flat-square&logo=electron&logoColor=9FEAF9)
+![Nginx](https://img.shields.io/badge/Nginx-0D0D0D?style=flat-square&logo=nginx&logoColor=009639)
+![PM2](https://img.shields.io/badge/PM2-0D0D0D?style=flat-square&logo=pm2&logoColor=2B037A)
+
+[↗ GitHub Repository](https://github.com/Ajmi-Russo/Sarbini) · `Repository link can be updated`
+
+---
+
+### <img src="https://img.shields.io/badge/03-DISCORD%20SYSTEMS-E32636?style=flat-square&labelColor=0D0D0D" alt="Discord Systems" />
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AUTOMATION-BOT%20ENGINEERING-E32636?style=for-the-badge&labelColor=0D0D0D" alt="Automation" />
+
+### DISCORD BOTS — AUTOMATION SYSTEMS
+
+**More than bots. Interactive systems built around communities.**
+
+</div>
+
+I develop Discord applications focused on automation, community management, interactive games, and custom integrations.
+
+**Core features**
+
+- Custom Discord bots.
+- Interactive game systems.
+- Ticket and moderation systems.
+- Automated management tools.
+- API integrations.
+- Persistent database systems.
+- Dynamic Discord interfaces and components.
+
+**Technology**
+
+![Discord.js](https://img.shields.io/badge/discord.js-0D0D0D?style=flat-square&logo=discord&logoColor=5865F2)
+![Node.js](https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=node.js&logoColor=83CD29)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=3178C6)
+![Canvas](https://img.shields.io/badge/Canvas-0D0D0D?style=flat-square&logo=html5&logoColor=E34F26)
+![Database](https://img.shields.io/badge/Databases-0D0D0D?style=flat-square&logo=databricks&logoColor=E32636)
+
+[↗ Explore my repositories](https://github.com/Ajmi-Russo?tab=repositories)
+
+---
+
+## `04` / TECH_STACK
+
+*Tools are just instruments. Understanding how to use them is what matters.*
+
+<div align="center">
+
+### `LANGUAGES & FRONTEND`
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,react,python&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, React, Python" />
+
+<br/><br/>
+
+### `BACKEND & DATABASES`
+
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,mysql,supabase&theme=dark" alt="Node.js, PostgreSQL, MySQL, Supabase" />
+
+<br/><br/>
 
 ### `TOOLS & INFRASTRUCTURE`
 
-<img src="[https://skillicons.dev/icons?i=git,github,linux,docker,electron,nginx&theme=dark](https://skillicons.dev/icons?i=git,github,linux,docker,electron,nginx\&theme=dark)" />
-
-<br><br>
-
-### `FRONTEND`
-
-<img src="[https://skillicons.dev/icons?i=react,vite,html,css&theme=dark](https://skillicons.dev/icons?i=react,vite,html,css\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,electron,vercel,nginx&theme=dark" alt="Git, GitHub, Linux, Docker, Electron, Vercel, Nginx" />
 
 </div>
 
-<br>
+---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- GITHUB TROPHIES -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> achievements`
+## `05` / GITHUB_STATS
 
 <div align="center">
 
-<img src="[https://github-profile-trophy.vercel.app/?username=Ajmi-Russo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Ajmi-Russo\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)" width="98%" alt="GitHub trophies" />
+### `THE NUMBERS BEHIND THE CODE`
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ajmi-Russo&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E32636&icon_color=E32636&text_color=C9C9C9&ring_color=E32636&include_all_commits=true" alt="AJMI GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajmi-Russo&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E32636&text_color=C9C9C9&langs_count=8" alt="AJMI most used programming languages" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Ajmi-Russo&hide_border=true&background=0D0D0D&ring=E32636&fire=E32636&currStreakLabel=E32636&sideLabels=C9C9C9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="AJMI GitHub contribution streak" />
+
+<br/><br/>
+
+### `CONTRIBUTION ACTIVITY`
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ajmi-Russo&bg_color=0D0D0D&color=C9C9C9&line=E32636&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&custom_title=AJMI%20%2F%20CONTRIBUTION%20GRAPH" alt="AJMI contribution activity graph" />
 
 </div>
 
-<br>
+---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- GITHUB STATS -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> github.stats()`
+## `06` / CONTRIBUTION_SNAKE
 
 <div align="center">
 
-<img src="[https://github-readme-stats.vercel.app/api?username=Ajmi-Russo&show_icons=true&hide_border=true&bg_color=050A14&title_color=00B4FF&text_color=CFE6FF&icon_color=00B4FF&ring_color=00B4FF&include_all_commits=true&custom_title=AJMI%27S%20GITHUB%20STATS](https://github-readme-stats.vercel.app/api?username=Ajmi-Russo\&show_icons=true\&hide_border=true\&bg_color=050A14\&title_color=00B4FF\&text_color=CFE6FF\&icon_color=00B4FF\&ring_color=00B4FF\&include_all_commits=true\&custom_title=AJMI%27S%20GITHUB%20STATS)" width="49%" alt="GitHub statistics" />
+*Every contribution leaves a trace.*
 
-<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ajmi-Russo&layout=compact&hide_border=true&bg_color=050A14&title_color=00B4FF&text_color=CFE6FF&langs_count=8&custom_title=LANGUAGES](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajmi-Russo\&layout=compact\&hide_border=true\&bg_color=050A14\&title_color=00B4FF\&text_color=CFE6FF\&langs_count=8\&custom_title=LANGUAGES)" width="49%" alt="Top languages" />
-
-<br><br>
-
-<img src="[https://streak-stats.demolab.com?user=Ajmi-Russo&theme=dark&hide_border=true&background=050A14&stroke=0B3A7A&ring=00B4FF&fire=4DE1FF&currStreakNum=FFFFFF&currStreakLabel=00B4FF&sideNums=FFFFFF&sideLabels=7FB8FF&dates=5F86B8](https://streak-stats.demolab.com?user=Ajmi-Russo\&theme=dark\&hide_border=true\&background=050A14\&stroke=0B3A7A\&ring=00B4FF\&fire=4DE1FF\&currStreakNum=FFFFFF\&currStreakLabel=00B4FF\&sideNums=FFFFFF\&sideLabels=7FB8FF\&dates=5F86B8)" width="75%" alt="GitHub contribution streak" />
+<img src="https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
 
 </div>
 
-<br>
+> **Setup note:** The snake animation requires a GitHub Actions workflow that generates `github-contribution-grid-snake-dark.svg` and publishes it to an `output` branch. The image will appear after the workflow has run successfully.
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+---
 
-<!-- ACTIVITY GRAPH -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> activity --graph`
+## `07` / CONNECT
 
 <div align="center">
 
-<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ajmi-Russo&bg_color=050A14&color=7FB8FF&line=00B4FF&point=FFFFFF&area=true&area_color=0057FF&hide_border=true&radius=8&custom_title=CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=Ajmi-Russo\&bg_color=050A14\&color=7FB8FF\&line=00B4FF\&point=FFFFFF\&area=true\&area_color=0057FF\&hide_border=true\&radius=8\&custom_title=CONTRIBUTION%20ACTIVITY)" width="98%" alt="GitHub contribution activity graph" />
+### `GOT AN IDEA? LET'S BUILD SOMETHING.`
+
+I'm always interested in technology, creative development, automation, and interesting collaborations.
+
+<br/>
+
+<a href="https://github.com/Ajmi-Russo">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20THE%20WORK-E32636?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" />
+</a>
+
+<a href="https://discord.com/users/768941626990526484">
+<img src="https://img.shields.io/badge/DISCORD-768941626990526484-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D0D0D" alt="Discord" />
+</a>
+
+<br/><br/>
+
+**GITHUB:** [@Ajmi-Russo](https://github.com/Ajmi-Russo)
+
+**DISCORD ID:** `768941626990526484`
 
 </div>
 
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- CONTRIBUTION SNAKE -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> contribution.matrix`
+---
 
 <div align="center">
-
-<img src="[https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg)" width="98%" alt="GitHub contribution snake animation" />
-
-</div>
-
-> **Note:** The snake requires the GitHub Actions workflow described below.
-
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- CURRENTLY -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> currently.running`
 
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│                                                                  │
-│  PROCESS                     STATUS                              │
-│  ─────────────────────────────────────────────────────────────   │
-│                                                                  │
-│  Business Intelligence      ████████████████████  ACTIVE         │
-│  Russo API                  ███████████████████░  BUILDING        │
-│  Sarbini                   ██████████████████░░  MAINTAINING      │
-│  Discord Systems            ███████████████████░  ACTIVE          │
-│  Learning                   ████████████████████  ACTIVE          │
-│                                                                  │
-└──────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   $ sudo systemctl status ajmi                               │
+│                                                              │
+│   ● developer.service        ACTIVE                          │
+│   ● creativity.service       ACTIVE                          │
+│   ● learning.service         RUNNING                         │
+│   ● ambition.service         UNLIMITED                        │
+│                                                              │
+│   STATUS: BUILDING THE NEXT THING...                         │
+│                                                              │
+│   [████████████████████████████████████████] 100%            │
+│                                                              │
+│   "The best way to predict the future is to build it."       │
+│                                                              │
+│   root@ajmi:~$ exit                                           │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
 ```
 
-<br>
+<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-E32636?style=flat-square&labelColor=0D0D0D" alt="Built with passion" />
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- CONTACT -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `> connect`
-
-<div align="center">
-
-<a href="[https://github.com/Ajmi-Russo](https://github.com/Ajmi-Russo)">
-<img src="[https://img.shields.io/badge/GITHUB-050A14?style=for-the-badge&logo=github&logoColor=00B4FF](https://img.shields.io/badge/GITHUB-050A14?style=for-the-badge\&logo=github\&logoColor=00B4FF)" />
-</a>
-
-<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)">
-<img src="[https://img.shields.io/badge/LINKEDIN-050A14?style=for-the-badge&logo=linkedin&logoColor=00B4FF](https://img.shields.io/badge/LINKEDIN-050A14?style=for-the-badge\&logo=linkedin\&logoColor=00B4FF)" />
-</a>
-
-<a href="[https://discord.com/users/768941626990526484](https://discord.com/users/768941626990526484)">
-<img src="[https://img.shields.io/badge/DISCORD-050A14?style=for-the-badge&logo=discord&logoColor=00B4FF](https://img.shields.io/badge/DISCORD-050A14?style=for-the-badge\&logo=discord\&logoColor=00B4FF)" />
-</a>
-
-<a href="mailto\:medazizajmi81\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-050A14?style=for-the-badge&logo=gmail&logoColor=00B4FF](https://img.shields.io/badge/EMAIL-050A14?style=for-the-badge\&logo=gmail\&logoColor=00B4FF)" /> \</a>
-
-<br><br>
-
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1800&color=5F86B8&center=true&vCenter=true&width=500&lines=ajmi%40terminal%3A\~%24+echo+%22thanks+for+visiting%22;thanks+for+visiting;ajmi%40terminal%3A\~%24+git+status;everything+is+up+to+date+%E2%9C%93;ajmi%40terminal%3A\~%24+\_](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=3500\&pause=1800\&color=5F86B8\&center=true\&vCenter=true\&width=500\&lines=ajmi%40terminal%3A~%24+echo+%22thanks+for+visiting%22;thanks+for+visiting;ajmi%40terminal%3A~%24+git+status;everything+is+up+to+date+%E2%9C%93;ajmi%40terminal%3A~%24+_)" alt="Terminal footer animation" />
-
-</div>
-
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- FOOTER -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0057FF,50:071B3D,100:050A14&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:0057FF,50:071B3D,100:050A14\&animation=fadeIn)" width="100%" />
+<sub>© AJMI MED AZIZ · 2026 · ALL SYSTEMS OPERATIONAL</sub>
 
 </div>
