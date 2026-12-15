@@ -1,7 +1,7 @@
  <div align="center">
 
 <div align="center">
-  <img src="ajmirusso.svg" alt="AJMI RUSSO" width="100%" />
+  <img src="assets/ajmirusso.svg" alt="AJMI RUSSO" width="100%" />
 </div>
 
 <br/>
