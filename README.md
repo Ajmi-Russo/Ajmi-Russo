@@ -1,136 +1,368 @@
-<div align="center">
+\<div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="AJMI MED AZIZ — Business Intelligence • Developer • Builder" />
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1200&color=00B4FF&center=true&vCenter=true&width=460&lines=%3E+booting+ajmi.sys...;%3E+turning+data+into+decisions;%3E+shipping+APIs+%26+Discord+bots;%3E+system+online_" alt="Typing animation" />
-</a>
+\<!-- HERO -->
 
-<br/>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00b4ff?style=flat-square&labelColor=050a14" alt="Status" />
-<img src="https://img.shields.io/badge/ROLE-BI_STUDENT-2f6bff?style=flat-square&labelColor=050a14" alt="Role" />
-<img src="https://img.shields.io/badge/FOCUS-BACKEND_%26_APIs-00b4ff?style=flat-square&labelColor=050a14" alt="Focus" />
-<img src="https://img.shields.io/badge/BUILDING-RUSSO_%7C_SARBINI-2f6bff?style=flat-square&labelColor=050a14" alt="Building" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=AJMI%20MED%20AZIZ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Business%20Intelligence%20%7C%20Developer%20%7C%20Builder&descAlignY=60&descSize=17&animation=fadeIn&color=0:050a14,45:071b3d,100:0057ff](https://capsule-render.vercel.app/api?type=waving\&height=220\&section=header\&text=AJMI%20MED%20AZIZ\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Business%20Intelligence%20%7C%20Developer%20%7C%20Builder\&descAlignY=60\&descSize=17\&animation=fadeIn\&color=0:050a14,45:071b3d,100:0057ff)" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<br>
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=00B4FF&center=true&vCenter=true&width=700&lines=%3E+booting+ajmi.sys...;%3E+initializing+developer+environment...;%3E+turning+data+into+decisions;%3E+building+APIs+%26+automation;%3E+shipping+Discord+bots;%3E+system+online+%E2%9C%93](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2800\&pause=900\&color=00B4FF\&center=true\&vCenter=true\&width=700\&lines=%3E+booting+ajmi.sys...;%3E+initializing+developer+environment...;%3E+turning+data+into+decisions;%3E+building+APIs+%26+automation;%3E+shipping+Discord+bots;%3E+system+online+%E2%9C%93)" alt="Typing animation" />
 
-## `> ABOUT`
+\<br>\<br>
 
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: whoami — AJMI MED AZIZ, Business Intelligence student and developer" />
-</div>
+\<img src="[https://img.shields.io/badge/STATUS-ONLINE-00B4FF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/STATUS-ONLINE-00B4FF?style=for-the-badge\&labelColor=050A14)" />
+\<img src="[https://img.shields.io/badge/ROLE-BI%20STUDENT-2F6BFF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/ROLE-BI%20STUDENT-2F6BFF?style=for-the-badge\&labelColor=050A14)" />
+\<img src="[https://img.shields.io/badge/FOCUS-BACKEND%20%26%20APIs-00B4FF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/FOCUS-BACKEND%20%26%20APIs-00B4FF?style=for-the-badge\&labelColor=050A14)" />
+\<img src="[https://img.shields.io/badge/BUILDING-RUSSO%20%7C%20SARBINI-2F6BFF?style=for-the-badge&labelColor=050A14](https://img.shields.io/badge/BUILDING-RUSSO%20%7C%20SARBINI-2F6BFF?style=for-the-badge\&labelColor=050A14)" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<br>\<br>
 
-## `> ACTIVITY LOG`
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=00B4FF](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=00B4FF)" width="85%" />
 
-<div align="center">
-  <img src="assets/timeline.svg" width="100%" alt="2026 timeline: Russo API, Sarbini, Discord Bots, Business Intelligence" />
-</div>
+\</div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<br>
 
-## `> PROJECTS`
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<div align="center">
+\<!-- ABOUT -->
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/russo">
-  <img src="assets/project-russo.svg" width="100%" alt="Russo — API licensing platform" />
-</a>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/russo"><img src="https://img.shields.io/badge/GITHUB-RUSSO-0a1a33?style=for-the-badge&logo=github&logoColor=00b4ff" alt="Russo on GitHub" /></a>
-<a href="https://your-russo-demo-link.example"><img src="https://img.shields.io/badge/LIVE-DEMO-00b4ff?style=for-the-badge&labelColor=0a1a33" alt="Russo demo" /></a>
+## `> whoami`
 
-<br/><br/>
+\<div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/sarbini">
-  <img src="assets/project-sarbini.svg" width="100%" alt="Sarbini — restaurant discovery and management platform" />
-</a>
+```text
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║   AJMI MED AZIZ                                                   ║
+║   ────────────────────────────────────────────────────────────   ║
+║                                                                  ║
+║   Business Intelligence student & developer.                     ║
+║                                                                  ║
+║   I build APIs, automation systems, Discord bots,                ║
+║   dashboards and full-stack applications.                        ║
+║                                                                  ║
+║   Currently exploring backend architecture, databases,            ║
+║   AI-powered systems and turning ideas into working products.     ║
+║                                                                  ║
+║   > status: ONLINE                                               ║
+║   > location: TUNISIA                                            ║
+║   > coffee: REQUIRED                                             ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+```
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/sarbini"><img src="https://img.shields.io/badge/GITHUB-SARBINI-0a1a33?style=for-the-badge&logo=github&logoColor=00b4ff" alt="Sarbini on GitHub" /></a>
-<a href="https://your-sarbini-demo-link.example"><img src="https://img.shields.io/badge/LIVE-DEMO-00b4ff?style=for-the-badge&labelColor=0a1a33" alt="Sarbini demo" /></a>
+\</div>
 
-<br/><br/>
+\<br>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/discord-bots">
-  <img src="assets/project-bots.svg" width="100%" alt="Discord Bots — automation systems" />
-</a>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/discord-bots"><img src="https://img.shields.io/badge/GITHUB-DISCORD_BOTS-0a1a33?style=for-the-badge&logo=github&logoColor=00b4ff" alt="Discord bots on GitHub" /></a>
-<a href="https://your-bot-demo-link.example"><img src="https://img.shields.io/badge/LIVE-DEMO-00b4ff?style=for-the-badge&labelColor=0a1a33" alt="Bot demo" /></a>
+\<!-- TERMINAL -->
 
-</div>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<div align="center">
 
-## `> TECH STACK`
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1200&color=5F86B8&center=true&vCenter=true&width=650&lines=ajmi%40terminal%3A\~%24+neofetch;ajmi%40terminal%3A\~%24+./start-project.sh;ajmi%40terminal%3A\~%24+git+commit+-m+%22ship+it%22;ajmi%40terminal%3A\~%24+systemctl+status+developer;developer.service+-+active+(running)](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=14\&duration=3500\&pause=1200\&color=5F86B8\&center=true\&vCenter=true\&width=650\&lines=ajmi%40terminal%3A~%24+neofetch;ajmi%40terminal%3A~%24+./start-project.sh;ajmi%40terminal%3A~%24+git+commit+-m+%22ship+it%22;ajmi%40terminal%3A~%24+systemctl+status+developer;developer.service+-+active+\(running\))" alt="Terminal animation" />
 
-<div align="center">
+\</div>
 
-<img src="assets/skills.svg" width="100%" alt="Modules loaded: Business Intelligence, Backend, API design, Discord bots, Databases" />
+\<br>
 
-<br/>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-**`LANGUAGES & FRONTEND`**<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,html,css&theme=dark" alt="JavaScript, TypeScript, Python, React, HTML, CSS" />
+\<!-- ACTIVITY -->
 
-<br/><br/>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-**`BACKEND & DATA`**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,supabase&theme=dark" alt="Node.js, MySQL, PostgreSQL, Supabase" />
+## `> activity.log`
 
-<br/><br/>
+```text
+┌─ 2026 ───────────────────────────────────────────────────────────┐
+│                                                                  │
+│  [01] RUSSO API                                                  │
+│       └─ API licensing & management platform                     │
+│                                                                  │
+│  [02] SARBINI                                                     │
+│       └─ Restaurant discovery, QR ordering & management           │
+│                                                                  │
+│  [03] DISCORD SYSTEMS                                             │
+│       └─ Bots, automation, games & utility systems               │
+│                                                                  │
+│  [04] BUSINESS INTELLIGENCE                                      │
+│       └─ Data, dashboards, databases & analytics                  │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
+```
 
-**`TOOLS & INFRA`**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,electron&theme=dark" alt="Git, GitHub, Linux, Docker, Electron" />
+\<br>
 
-</div>
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<!-- PROJECTS -->
 
-## `> GITHUB STATS`
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<div align="center">
+## `> projects`
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=050a14&title_color=00b4ff&text_color=cfe6ff&icon_color=00b4ff&border_color=0b3a7a&ring_color=00b4ff&include_all_commits=true&count_private=true" alt="GitHub stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=050a14&title_color=00b4ff&text_color=cfe6ff&border_color=0b3a7a&langs_count=8" alt="Top languages" width="49%" />
+### `01 // RUSSO`
 
-<br/>
+\<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=050A14&border=0B3A7A&stroke=0B3A7A&ring=00B4FF&fire=4DE1FF&currStreakNum=FFFFFF&currStreakLabel=00B4FF&sideNums=FFFFFF&sideLabels=7FB8FF&dates=5F86B8" alt="Contribution streak" width="98%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=RUSSO%20API&fontSize=30&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=RUSSO%20API\&fontSize=30\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
 
-</div>
+\<br>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+**API Licensing Platform**
 
-## `> CONTRIBUTION GRAPH`
+A commercial API platform designed for license management, API keys, customers, configurations and usage statistics.
 
-<div align="center">
+\<br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=050a14&color=7fb8ff&line=00b4ff&point=ffffff&area=true&area_color=0057ff&hide_border=true&radius=6" alt="Contribution graph" width="98%" />
+\<img src="[https://skillicons.dev/icons?i=nodejs,js,postgres,supabase,vercel&theme=dark](https://skillicons.dev/icons?i=nodejs,js,postgres,supabase,vercel\&theme=dark)" />
 
-</div>
+\<br>\<br>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+\<a href="[https://github.com/Ajmi-Russo/russo](https://github.com/Ajmi-Russo/russo)">
+\<img src="[https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14](https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=050A14)" />
+\</a>
 
-## `> CONTACT`
+\</div>
 
-<div align="center">
+---
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GITHUB-050a14?style=for-the-badge&logo=github&logoColor=00b4ff" alt="GitHub" /></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-050a14?style=for-the-badge&logo=linkedin&logoColor=00b4ff" alt="LinkedIn" /></a>
-<a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/DISCORD-050a14?style=for-the-badge&logo=discord&logoColor=00b4ff" alt="Discord" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/EMAIL-050a14?style=for-the-badge&logo=gmail&logoColor=00b4ff" alt="Email" /></a>
+### `02 // SARBINI`
 
-<br/><br/>
+\<div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1500&color=5F86B8&center=true&vCenter=true&width=420&lines=ajmi%40terminal%3A~%24+echo+%22see+you+soon%22;see+you+soon;ajmi%40terminal%3A~%24+_" alt="Terminal footer" />
-</a>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=SARBINI&fontSize=30&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=SARBINI\&fontSize=30\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061a3a,100:0057ff&height=100&section=footer" width="100%" alt="" />
+\<br>
 
-</div>
+**Restaurant Discovery & Management Platform**
+
+Restaurant discovery, reservations, QR menus, table ordering, restaurant management, notifications and analytics.
+
+\<br>
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,js,mysql,html,css,electron,nginx&theme=dark](https://skillicons.dev/icons?i=nodejs,js,mysql,html,css,electron,nginx\&theme=dark)" />
+
+\<br>\<br>
+
+\<a href="[https://github.com/Ajmi-Russo/sarbini](https://github.com/Ajmi-Russo/sarbini)">
+\<img src="[https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14](https://img.shields.io/badge/SOURCE%20CODE-00B4FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=050A14)" />
+\</a>
+
+\</div>
+
+---
+
+### `03 // DISCORD SYSTEMS`
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&text=DISCORD%20SYSTEMS&fontSize=28&fontColor=00B4FF&color=050A14&stroke=0B3A7A&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&text=DISCORD%20SYSTEMS\&fontSize=28\&fontColor=00B4FF\&color=050A14\&stroke=0B3A7A\&strokeWidth=1\&animation=fadeIn)" width="100%" />
+
+\<br>
+
+**Bots • Automation • Games • APIs**
+
+Discord applications built with discord.js, Node.js and custom APIs.
+
+\<br>
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,js,ts,mysql,postgres&theme=dark](https://skillicons.dev/icons?i=nodejs,js,ts,mysql,postgres\&theme=dark)" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- TECH STACK -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> modules.loaded`
+
+\<div align="center">
+
+### `LANGUAGES`
+
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,python,html,css\&theme=dark)" />
+
+\<br>\<br>
+
+### `BACKEND`
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
+
+\<br>\<br>
+
+### `DATABASES & DATA`
+
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,supabase\&theme=dark)" />
+
+\<br>\<br>
+
+### `TOOLS & INFRASTRUCTURE`
+
+\<img src="[https://skillicons.dev/icons?i=git,github,linux,docker,electron,nginx&theme=dark](https://skillicons.dev/icons?i=git,github,linux,docker,electron,nginx\&theme=dark)" />
+
+\<br>\<br>
+
+### `FRONTEND`
+
+\<img src="[https://skillicons.dev/icons?i=react,vite,html,css&theme=dark](https://skillicons.dev/icons?i=react,vite,html,css\&theme=dark)" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- GITHUB TROPHIES -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> achievements`
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=Ajmi-Russo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Ajmi-Russo\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)" width="98%" alt="GitHub trophies" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- GITHUB STATS -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> github.stats()`
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=Ajmi-Russo&show_icons=true&hide_border=true&bg_color=050A14&title_color=00B4FF&text_color=CFE6FF&icon_color=00B4FF&ring_color=00B4FF&include_all_commits=true&custom_title=AJMI%27S%20GITHUB%20STATS](https://github-readme-stats.vercel.app/api?username=Ajmi-Russo\&show_icons=true\&hide_border=true\&bg_color=050A14\&title_color=00B4FF\&text_color=CFE6FF\&icon_color=00B4FF\&ring_color=00B4FF\&include_all_commits=true\&custom_title=AJMI%27S%20GITHUB%20STATS)" width="49%" alt="GitHub statistics" />
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ajmi-Russo&layout=compact&hide_border=true&bg_color=050A14&title_color=00B4FF&text_color=CFE6FF&langs_count=8&custom_title=LANGUAGES](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajmi-Russo\&layout=compact\&hide_border=true\&bg_color=050A14\&title_color=00B4FF\&text_color=CFE6FF\&langs_count=8\&custom_title=LANGUAGES)" width="49%" alt="Top languages" />
+
+\<br>\<br>
+
+\<img src="[https://streak-stats.demolab.com?user=Ajmi-Russo&theme=dark&hide_border=true&background=050A14&stroke=0B3A7A&ring=00B4FF&fire=4DE1FF&currStreakNum=FFFFFF&currStreakLabel=00B4FF&sideNums=FFFFFF&sideLabels=7FB8FF&dates=5F86B8](https://streak-stats.demolab.com?user=Ajmi-Russo\&theme=dark\&hide_border=true\&background=050A14\&stroke=0B3A7A\&ring=00B4FF\&fire=4DE1FF\&currStreakNum=FFFFFF\&currStreakLabel=00B4FF\&sideNums=FFFFFF\&sideLabels=7FB8FF\&dates=5F86B8)" width="75%" alt="GitHub contribution streak" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- ACTIVITY GRAPH -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> activity --graph`
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ajmi-Russo&bg_color=050A14&color=7FB8FF&line=00B4FF&point=FFFFFF&area=true&area_color=0057FF&hide_border=true&radius=8&custom_title=CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=Ajmi-Russo\&bg_color=050A14\&color=7FB8FF\&line=00B4FF\&point=FFFFFF\&area=true\&area_color=0057FF\&hide_border=true\&radius=8\&custom_title=CONTRIBUTION%20ACTIVITY)" width="98%" alt="GitHub contribution activity graph" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- CONTRIBUTION SNAKE -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> contribution.matrix`
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg)" width="98%" alt="GitHub contribution snake animation" />
+
+\</div>
+
+> **Note:** The snake requires the GitHub Actions workflow described below.
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- CURRENTLY -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> currently.running`
+
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│                                                                  │
+│  PROCESS                     STATUS                              │
+│  ─────────────────────────────────────────────────────────────   │
+│                                                                  │
+│  Business Intelligence      ████████████████████  ACTIVE         │
+│  Russo API                  ███████████████████░  BUILDING        │
+│  Sarbini                   ██████████████████░░  MAINTAINING      │
+│  Discord Systems            ███████████████████░  ACTIVE          │
+│  Learning                   ████████████████████  ACTIVE          │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
+```
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- CONTACT -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## `> connect`
+
+\<div align="center">
+
+\<a href="[https://github.com/Ajmi-Russo](https://github.com/Ajmi-Russo)">
+\<img src="[https://img.shields.io/badge/GITHUB-050A14?style=for-the-badge&logo=github&logoColor=00B4FF](https://img.shields.io/badge/GITHUB-050A14?style=for-the-badge\&logo=github\&logoColor=00B4FF)" />
+\</a>
+
+\<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-050A14?style=for-the-badge&logo=linkedin&logoColor=00B4FF](https://img.shields.io/badge/LINKEDIN-050A14?style=for-the-badge\&logo=linkedin\&logoColor=00B4FF)" />
+\</a>
+
+\<a href="[https://discord.com/users/768941626990526484](https://discord.com/users/768941626990526484)">
+\<img src="[https://img.shields.io/badge/DISCORD-050A14?style=for-the-badge&logo=discord&logoColor=00B4FF](https://img.shields.io/badge/DISCORD-050A14?style=for-the-badge\&logo=discord\&logoColor=00B4FF)" />
+\</a>
+
+\<a href="mailto\:medazizajmi81\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-050A14?style=for-the-badge&logo=gmail&logoColor=00B4FF](https://img.shields.io/badge/EMAIL-050A14?style=for-the-badge\&logo=gmail\&logoColor=00B4FF)" /> \</a>
+
+\<br>\<br>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1800&color=5F86B8&center=true&vCenter=true&width=500&lines=ajmi%40terminal%3A\~%24+echo+%22thanks+for+visiting%22;thanks+for+visiting;ajmi%40terminal%3A\~%24+git+status;everything+is+up+to+date+%E2%9C%93;ajmi%40terminal%3A\~%24+\_](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=3500\&pause=1800\&color=5F86B8\&center=true\&vCenter=true\&width=500\&lines=ajmi%40terminal%3A~%24+echo+%22thanks+for+visiting%22;thanks+for+visiting;ajmi%40terminal%3A~%24+git+status;everything+is+up+to+date+%E2%9C%93;ajmi%40terminal%3A~%24+_)" alt="Terminal footer animation" />
+
+\</div>
+
+\<br>
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<!-- FOOTER -->
+
+\<!-- ═══════════════════════════════════════════════════════════════ -->
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0057FF,50:071B3D,100:050A14&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:0057FF,50:071B3D,100:050A14\&animation=fadeIn)" width="100%" />
+
+\</div>
