@@ -9,7 +9,7 @@
 </div>
 
 
-</div>
+
 
 **I build Power BI models that turn noisy data into clear next steps**
 
