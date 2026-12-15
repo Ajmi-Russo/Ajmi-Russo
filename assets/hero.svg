@@ -97,11 +97,11 @@
     <radialGradient id="backlight" cx="50%" cy="50%" r="55%">
       <stop offset="0%"   stop-color="#58a6ff" stop-opacity="0.35"/>
       <stop offset="55%"  stop-color="#1f6feb" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect width="1280" height="1115" fill="#0a0a0a"/>
+  <rect width="1280" height="1115" fill="#000"/>
 
   <!-- HERO PANEL -->
   <rect x="60" y="60" width="1160" height="340" rx="18"
