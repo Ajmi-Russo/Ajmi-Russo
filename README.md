@@ -11,13 +11,11 @@
   <img src="assets/connect.svg" alt="act_log" width="100%" />
 </div>
 
-<div align="left">
-  <img src="assets/btn_github.svg" alt="act_log" width="50%" />
+<div >
+  <img align="left" src="assets/btn_github.svg" alt="act_log" width="50%" />
+  <img align="right" src="assets/btn_discord.svg" alt="act_log" width="50%" />
 </div>
 
-<div align="right">
-  <img src="assets/btn_discord.svg" alt="act_log" width="50%" />
-</div>
 
 <div align="center">
   <img src="assets/footer.svg" alt="act_log" width="100%" />
