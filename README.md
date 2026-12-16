@@ -4,7 +4,7 @@
   <img src="assets/hero-edited.svg" alt="hero" width="100%" />
 
   <img src="assets/projects.svg" alt="hero" width="100%" />
-
+  ---
   <img src="assets/technology_mindset.svg" alt="hero" width="100%" />
   <img src="assets/activity_log.svg" alt="act_log" width="100%" />
 </div>
