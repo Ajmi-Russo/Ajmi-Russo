@@ -12,11 +12,11 @@
 </div>
 
 <div align="left">
-  <img src="assets/btn_github.svg" alt="act_log" width="100%" />
+  <img src="assets/btn_github.svg" alt="act_log" width="50%" />
 </div>
 
 <div align="right">
-  <img src="assets/btn_discord.svg" alt="act_log" width="100%" />
+  <img src="assets/btn_discord.svg" alt="act_log" width="50%" />
 </div>
 
 <div align="center">
