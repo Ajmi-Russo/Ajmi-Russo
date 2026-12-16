@@ -11,17 +11,23 @@
   <img src="assets/connect.svg" alt="act_log" width="100%" />
 </div>
 
-<div >
-  <img align="left" src="assets/btn_github.svg" alt="act_log" width="49%" />
-  <img align="right" src="assets/btn_discord.svg" alt="act_log" width="49%" />
-</div>
-
+<table>
+  <tr>
+    <td width="50%">
+      <img src="assets/btn_github.svg" alt="GitHub" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="assets/btn_discord.svg" alt="Discord" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="assets/footer.svg" alt="act_log" width="100%" />
 </div>
 
 <div align="center">
+
 **I build Power BI models that turn noisy data into clear next steps**
 
 _From raw SQL to executive decisions: building Power BI solutions that drive action, not just views._
