@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/hero-black.svg" alt="hero" width="100%" />
+  <img src="assets/hero-edited.svg" alt="hero" width="100%" />
 </div>
 
 
@@ -34,34 +34,9 @@
 
 ---
 
-## `01` / ABOUT
-
-```text
-┌────────────────────────────── AJMI ──────────────────────────────┐
-│                                                                  │
-│  > WHOAMI                                                        │
-│                                                                  │
-│  Business Intelligence student & developer.                      │
-│                                                                  │
-│  > WHAT_I_DO                                                     │
-│                                                                  │
-│  ├── Business Intelligence & data-driven solutions               │
-│  ├── Full-stack application development                          │
-│  ├── Backend engineering & API architecture                      │
-│  ├── Discord bots & automation systems                           │
-│  ├── Database design & management                                │
-│  └── Exploring AI-powered applications                           │
-│                                                                  │
-│  > PHILOSOPHY                                                    │
-│                                                                  │
-│  Build with purpose. Think in systems.                           │
-│  Keep learning. Never stop experimenting.                        │
-│                                                                  │
-│  > CURRENT_STATE                                                 │
-│                                                                  │
-│  [ LEARNING ] [ BUILDING ] [ IMPROVING ]                         │
-│                                                                  │
-└──────────────────────────────────────────────────────────────────┘
+<div align="center">
+  <img src="assets/projects.svg" alt="hero" width="100%" />
+</div>
 ```
 
 I'm interested in the intersection of software engineering, data, automation, and product development.

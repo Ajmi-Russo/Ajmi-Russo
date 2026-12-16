@@ -188,7 +188,7 @@
   <line x1="60" y1="430" x2="1220" y2="430" class="sweep" stroke-width="1.4" style="animation-delay:1.20s"/>
 
   <!-- About -->
-  <text x="80" y="488" class="h">about</text>
+  <text x="80" y="488" class="h">Latest</text>
   <text x="176" y="488" class="dim">git log --graph</text>
   <line x1="94" y1="528" x2="94" y2="780" stroke="#2a4a7a" stroke-width="2" class="timeline" style="stroke-dasharray:254;stroke-dashoffset:254;animation-delay:3.17s;animation-duration:2.50s"/>
   <circle cx="94" cy="544" r="12" fill="#58a6ff" opacity="0" class="dot-halo" style="animation-delay:3.170s"/>
