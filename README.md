@@ -1,21 +1,20 @@
  <div align="center">
-
-<div align="center">
   <img src="assets/ajmirusso.svg" alt="AJMI RUSSO" width="100%" />
+
+  <img src="assets/hero-edited.svg" alt="hero" width="100%" />
+
+  <img src="assets/projects.svg" alt="hero" width="100%" />
+
+  <img src="assets/technology_mindset.svg" alt="hero" width="100%" />
+  <img src="assets/activity_log.svg" alt="act_log" width="100%" />
 </div>
 
 <div align="center">
-  <img src="assets/hero-edited.svg" alt="hero" width="100%" />
-</div>
-
-
-
-
 **I build Power BI models that turn noisy data into clear next steps**
 
-*From raw SQL to executive decisions: building Power BI solutions that drive action, not just views.*
+_From raw SQL to executive decisions: building Power BI solutions that drive action, not just views._
 
-*I don't just write code. I build things that work.*
+_I don't just write code. I build things that work._
 
 <br/>
 
@@ -34,61 +33,9 @@
 
 ---
 
-<div align="center">
-  <img src="assets/projects.svg" alt="hero" width="100%" />
-</div>
-```
-
-I'm interested in the intersection of software engineering, data, automation, and product development.
-
-From backend architecture and database structures to interactive interfaces and intelligent systems, I enjoy understanding how everything connects.
-
-My goal is simple: **build meaningful technology, not just more code.**
-
----
-
-## `02` / ACTIVITY.LOG
-
-<details open>
-<summary><b>▸ CURRENT DEVELOPMENT TIMELINE</b></summary>
-
-```text
-┌─ /var/log/ajmi/development.log ──────────────────────────────┐
-│                                                             │
-│  ● NOW                                                      │
-│  │                                                          │
-│  ├── RUSSO                                                  │
-│  │   └── API licensing & management infrastructure          │
-│  │       ├── License generation                             │
-│  │       ├── API authentication                             │
-│  │       └── Management & analytics                         │
-│  │                                                          │
-│  ├── SARBINI                                                │
-│  │   └── Restaurant discovery & management ecosystem        │
-│  │       ├── QR menus & reservations                        │
-│  │       ├── Orders & notifications                         │
-│  │       └── Restaurant management                          │
-│  │                                                          │
-│  ├── DISCORD SYSTEMS                                         │
-│  │   └── Bots, integrations & automation                    │
-│  │                                                          │
-│  └── BUSINESS INTELLIGENCE                                  │
-│      └── Data analysis, reporting & academic projects       │
-│                                                             │
-│  ● NEXT                                                     │
-│  │                                                          │
-│  └── More ideas. Better architecture. Bigger systems.       │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
-</details>
-
----
-
 ## `03` / PROJECTS
 
-*Selected systems. Different problems. One mindset.*
+_Selected systems. Different problems. One mindset._
 
 ### <img src="https://img.shields.io/badge/01-RUSSO-E32636?style=flat-square&labelColor=0D0D0D" alt="Russo" />
 
@@ -207,7 +154,7 @@ I develop Discord applications focused on automation, community management, inte
 
 ## `04` / TECH_STACK
 
-*Tools are just instruments. Understanding how to use them is what matters.*
+_Tools are just instruments. Understanding how to use them is what matters._
 
 <div align="center">
 
@@ -258,7 +205,7 @@ I develop Discord applications focused on automation, community management, inte
 
 <div align="center">
 
-*Every contribution leaves a trace.*
+_Every contribution leaves a trace._
 
 <img src="https://raw.githubusercontent.com/Ajmi-Russo/Ajmi-Russo/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
 
