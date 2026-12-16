@@ -12,8 +12,8 @@
 </div>
 
 <div >
-  <img align="left" src="assets/btn_github.svg" alt="act_log" width="50%" />
-  <img align="right" src="assets/btn_discord.svg" alt="act_log" width="50%" />
+  <img align="left" src="assets/btn_github.svg" alt="act_log" width="49%" />
+  <img align="right" src="assets/btn_discord.svg" alt="act_log" width="49%" />
 </div>
 
 
