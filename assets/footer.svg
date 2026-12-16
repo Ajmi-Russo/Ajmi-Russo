@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<defs>
+  <radialGradient id="bg" r="80%"><stop stop-color="#141722"/><stop offset="1" stop-color="#08090d"/></radialGradient>
+  <linearGradient id="border" x2="1" y2="1">
+    <stop stop-color="#ff3b30"/><stop offset=".5" stop-color="#ff9f43"/><stop offset="1" stop-color="#46d369"/>
+  </linearGradient>
+</defs>
+<rect x="2" y="2" width="1196" height="686" rx="22" fill="url(#bg)" stroke="#20242f"/>
+<rect x="2" y="2" width="1196" height="686" rx="22" fill="none" stroke="url(#border)" stroke-width="2"
+  pathLength="100" stroke-dasharray="18 82" stroke-linecap="round">
+  <animate attributeName="stroke-dashoffset" values="100;0" dur="9s" repeatCount="indefinite"/>
+</rect>
+<path d="M2 66H1198" stroke="#20242f"/>
+<circle cx="38" cy="35" r="7" fill="#ff3b30"/>
+<circle cx="62" cy="35" r="7" fill="#ff9f43"/>
+<circle cx="86" cy="35" r="7" fill="#46d369"/>
+<text x="600" y="41" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" font-weight="400" letter-spacing="0" fill="#858b98" >ajmi : systemd</text>
+<g><animate attributeName="opacity" values="1;1;0;0" keyTimes="0.00000;0.95000;0.99062;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.01562;0.03750;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><text x="130" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="20" font-weight="400" letter-spacing="0" fill="#46d369" >$</text></g>
+<clipPath id="cmd"><rect x="154.0" y="112" height="30.0" width="0"><animate attributeName="width" values="0;0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;312" keyTimes="0.00000;0.03750;0.04135;0.04519;0.04904;0.05288;0.05673;0.06058;0.06442;0.06827;0.07212;0.07596;0.07981;0.08365;0.08750;0.09135;0.09519;0.09904;0.10288;0.10673;0.11058;0.11442;0.11827;0.12212;0.12596;0.12981;0.13365;0.13750;1.00000" calcMode="discrete" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="154.0" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="20" font-weight="400" letter-spacing="0" fill="#f5f5f5" clip-path="url(#cmd)" textLength="312.0" lengthAdjust="spacingAndGlyphs">sudo systemctl status ajmi</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.16250;0.18438;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><circle cx="138" cy="192" r="7" fill="#46d369"/>
+<circle cx="138" cy="192" r="7" fill="none" stroke="#46d369">
+  <animate attributeName="r" values="7;20" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="166" y="198" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#f5f5f5" >developer.service</text>
+<path d="M400 193H780" stroke="#2b303d" stroke-width="2" stroke-dasharray="2 8"/>
+<text x="804" y="198" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#46d369" >ACTIVE</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.19688;0.21875;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><circle cx="138" cy="240" r="7" fill="#46d369"/>
+<circle cx="138" cy="240" r="7" fill="none" stroke="#46d369">
+  <animate attributeName="r" values="7;20" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="166" y="246" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#f5f5f5" >creativity.service</text>
+<path d="M400 241H780" stroke="#2b303d" stroke-width="2" stroke-dasharray="2 8"/>
+<text x="804" y="246" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#46d369" >ACTIVE</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.23125;0.25312;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><circle cx="138" cy="288" r="7" fill="#4da3ff"/>
+<circle cx="138" cy="288" r="7" fill="none" stroke="#4da3ff">
+  <animate attributeName="r" values="7;20" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="166" y="294" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#f5f5f5" >learning.service</text>
+<path d="M400 289H780" stroke="#2b303d" stroke-width="2" stroke-dasharray="2 8"/>
+<text x="804" y="294" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#4da3ff" >RUNNING</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.26562;0.28750;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><circle cx="138" cy="336" r="7" fill="#ff9f43"/>
+<circle cx="138" cy="336" r="7" fill="none" stroke="#ff9f43">
+  <animate attributeName="r" values="7;20" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="166" y="342" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#f5f5f5" >ambition.service</text>
+<path d="M400 337H780" stroke="#2b303d" stroke-width="2" stroke-dasharray="2 8"/>
+<text x="804" y="342" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#ff9f43" >UNLIMITED</text></g>
+<clipPath id="status"><rect x="130" y="405" height="28.5" width="0"><animate attributeName="width" values="0;0;11.4;22.8;34.2;45.6;57;68.4;79.8;91.2;102.6;114;125.4;136.8;148.2;159.6;171;182.4;193.8;205.2;216.6;228;239.4;250.8;262.2;273.6;285;296.4;307.8;319.2;330.6;342;353.4;364.8;376.2;387.6;387.6" keyTimes="0.00000;0.31875;0.32132;0.32390;0.32647;0.32904;0.33162;0.33419;0.33676;0.33934;0.34191;0.34449;0.34706;0.34963;0.35221;0.35478;0.35735;0.35993;0.36250;0.36507;0.36765;0.37022;0.37279;0.37537;0.37794;0.38051;0.38309;0.38566;0.38824;0.39081;0.39338;0.39596;0.39853;0.40110;0.40368;0.40625;1.00000" calcMode="discrete" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="130" y="424" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#ff9f43" clip-path="url(#status)" textLength="387.6" lengthAdjust="spacingAndGlyphs">STATUS: BUILDING THE NEXT THING...</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.40625;0.42812;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><rect x="130" y="458" width="840" height="16" rx="8" fill="#171b25"/>
+<rect x="130" y="458" height="16" rx="8" width="0" fill="url(#border)"><animate attributeName="width" values="0;0;310;520;840;840" keyTimes="0.00000;0.42500;0.47500;0.51875;0.58750;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/></rect></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.58750;0.60938;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><text x="996" y="474" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="700" letter-spacing="0" fill="#46d369" >100%</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.61875;0.64062;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><text x="600" y="548" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="0" fill="#858b98" font-style="italic">"The best way to predict the future is to build it."</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0.00000;0.68438;0.70625;1.00000" calcMode="linear" dur="16s" repeatCount="indefinite"/><text x="130" y="618" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#46d369" >root@ajmi:~$</text></g>
+<clipPath id="exit"><rect x="278.20000000000005" y="599" height="28.5" width="0"><animate attributeName="width" values="0;0;11.4;22.8;34.2;45.6;45.6" keyTimes="0.00000;0.70625;0.71719;0.72813;0.73906;0.75000;1.00000" calcMode="discrete" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text x="278.20000000000005" y="618" text-anchor="start" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="19" font-weight="400" letter-spacing="0" fill="#f5f5f5" clip-path="url(#exit)" textLength="45.6" lengthAdjust="spacingAndGlyphs">exit</text></g>
+<text x="600" y="664" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="400" letter-spacing="2.5" fill="#626977" >© AJMI MED AZIZ · 2026 · ALL SYSTEMS OPERATIONAL</text>
+<g transform="translate(982 596)"><rect width="176" height="30" rx="15" fill="#ff3b30" fill-opacity=".1" stroke="#ff3b30">
+  <animate attributeName="stroke-opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></rect>
+<text x="88" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ff3b30" >BUILT WITH PASSION</text></g>
+</svg>
